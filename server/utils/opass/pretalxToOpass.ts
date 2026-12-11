@@ -37,7 +37,7 @@ export function pretalxToOpass(pretalxData: PretalxResult) {
           describe: answer.enDesc || submission.abstract,
         },
         tags: [],
-        uri: `https://coscup.org/2026/session/${submission.code}`,
+        uri: `https://coscup.org/2027/session/${submission.code}`,
         co_write: null,
         qa: null,
         slide: null,

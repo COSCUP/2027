@@ -12,7 +12,7 @@ To see our past conference photos, please visit: [COSCUP flickr album](https://w
 
 [96.2% of attendees would recommend others to join COSCUP]{.text-center}
 
-## We wish all the sponsors in COSCUP Taiwan 2026 would...
+## We wish all the sponsors in COSCUP Taiwan 2027 would...
 
 - Be inspired by new ideas and creativity.
 - Start new collaborative projects.

@@ -6,10 +6,10 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
 
   app: {
-    baseURL: '/2026/',
+    baseURL: '/2027/',
     head: {
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/2026/favicon.svg' },
+        { rel: 'icon', type: 'image/x-icon', href: '/2027/favicon.svg' },
       ],
     },
   },
@@ -73,7 +73,7 @@ export default defineNuxtConfig({
     id: 'G-C9EMTMDSS1',
     enabled: process.env.NODE_ENV === 'production',
     config: {
-      page_title: 'COSCUP 2026',
+      page_title: 'COSCUP 2027',
     },
   },
 })

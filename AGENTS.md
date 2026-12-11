@@ -1,12 +1,12 @@
 ## Project Overview
 
-COSCUP 2026 conference website built with Nuxt 4, statically generated and deployed to GitHub Pages.
+COSCUP 2027 conference website built with Nuxt 4, statically generated and deployed to GitHub Pages.
 
 Follow @CONTRIBUTING.md for commit, branch, code style, and workflow conventions.
 
 ## Architecture
 
-**Framework:** Nuxt 4 (Vue 3) with static generation, base URL `/2026/`.
+**Framework:** Nuxt 4 (Vue 3) with static generation, base URL `/2027/`.
 
 **Styling:** UnoCSS with Tailwind Wind4 preset. Theme colors: `primary-50` through `primary-800`, `cp-green`.
 

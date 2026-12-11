@@ -42,7 +42,7 @@ export default defineEventHandler(async () => {
           type: type.name.en || type.name['zh-hans'],
         },
         tags: [],
-        uri: `https://coscup.org/2026/session/${submission.code}`,
+        uri: `https://coscup.org/2027/session/${submission.code}`,
       }
     })
     .filter((session): session is NonNullable<typeof session> => session !== null)

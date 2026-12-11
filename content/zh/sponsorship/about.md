@@ -12,7 +12,7 @@ COSCUP（Conference for Open Source Coders, Users and Promoters；開源人年�
 
 [96.2% 與會者願意推薦其他人參加往後的 COSCUP]{.text-center}
 
-## 我們期待所有的贊助單位在 COSCUP Taiwan 2026 都可以...
+## 我們期待所有的贊助單位在 COSCUP Taiwan 2027 都可以...
 
 - 激發新的想法、創意。
 - 獲得意想不到的合作計畫。

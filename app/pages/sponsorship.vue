@@ -211,7 +211,7 @@ const addOnFigures = computed(() => [
 
 <i18n lang="yaml">
 zh:
-  title: "COSCUP Taiwan 2026 贊助方案"
+  title: "COSCUP Taiwan 2027 贊助方案"
   tiers:
     heading: "贊助方案（單位：新台幣，外稅）"
     hint: ""
@@ -231,10 +231,10 @@ zh:
     bronze: "青銅級"
     friend: "好朋友級"
     community: "贊助社群客製化方案"
-  deadline: "因應相關製作物所需的工作時間，贊助截止日期：2026 年 7 月 06 日。"
+  deadline: "因應相關製作物所需的工作時間，贊助截止日期：2027 年 7 月 06 日。"
   contact: "聯絡我們："
 en:
-  title: "COSCUP Taiwan 2026 Sponsorship Program"
+  title: "COSCUP Taiwan 2027 Sponsorship Program"
   tiers:
     heading: "Sponsorship Package"
     hint: "(Unit: USD. Please note that actual foreign exchange rates will be applied to your sponsor fee, which will differ from the following prices that take 1 USD = 28 TWD)"
@@ -254,7 +254,7 @@ en:
     bronze: "Bronze"
     friend: "Friend"
     community: "Customized Community Sponsorship Program"
-  deadline: "Deadline for sponsorship: July 06, 2026"
+  deadline: "Deadline for sponsorship: July 06, 2027"
   contact: "Contact us:"
 </i18n>
 

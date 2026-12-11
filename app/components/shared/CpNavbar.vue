@@ -57,7 +57,7 @@ const otherLocale = computed(() => {
 
 <i18n lang="yaml">
 en:
-  logo_alt: "COSCUP 2026 Logo"
+  logo_alt: "COSCUP 2027 Logo"
   menu:
     home: "Home"
     about: "About"
@@ -71,7 +71,7 @@ en:
     blog: "Blog"
     coc: "CoC"
 zh:
-  logo_alt: "COSCUP 2026 標誌"
+  logo_alt: "COSCUP 2027 標誌"
   menu:
     home: "首頁"
     about: "關於我們"
