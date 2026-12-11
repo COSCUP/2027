@@ -8,6 +8,7 @@ export default defineNuxtConfig({
   app: {
     baseURL: '/2027/',
     head: {
+      title: 'COSCUP 2027 | Comming Soon',
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/2027/favicon.svg' },
       ],
